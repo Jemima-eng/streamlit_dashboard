@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: streamlit-container
-          image: jemimaekenyam/data-apps:JEVO
+          image: jemimaekenyam/data-apps:ELJ
           ports:
             - containerPort: 8501
 

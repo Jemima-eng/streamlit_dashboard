@@ -2,7 +2,7 @@
 
 DOCKER_USER="jemimaekenyam"
 IMAGE_NAME="data-apps"
-v_TAG="JEv1.3"
+v_TAG="ELJ"
 
 docker build -t "$DOCKER_USER/$IMAGE_NAME:$v_TAG" .
 
